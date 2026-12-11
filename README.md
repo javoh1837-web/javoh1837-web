@@ -21,12 +21,6 @@
 ![Codex](https://img.shields.io/badge/Codex-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## GitHub stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=javoh1837-web&show_icons=true&theme=transparent" alt="GitHub stats" />
-</p>
-
 ## Get in touch
 
 - GitHub: [@javoh1837-web](https://github.com/javoh1837-web)
